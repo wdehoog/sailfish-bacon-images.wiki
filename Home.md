@@ -8,11 +8,11 @@ The sailfish-bacon image needs to be installed together with a Cyanogenmod image
 A great place for finding tips and howtos oncluding installation: https://sailfish-for-opo.tchncs.de/. 
 
 ### Sensors
-For sensors (GPS, Rotation, etc.) to work you will need to replace the file sensors.qcom in 
-see the post from yacuken https://forums.oneplus.net/threads/sailfish-os-for-oneplus-one.279537/page-111#post-15246653 where he offers a download for a fixed sensors_fw. 
+For sensors (GPS, Rotation, etc.) to work you will need to replace the file sensors.qcom on your phone.
+See the post from yacuken https://forums.oneplus.net/threads/sailfish-os-for-oneplus-one.279537/page-111#post-15246653 where he offers a download for a fixed sensors_fw. 
 Since flashing the zip might not work with MultiROM you can:
-  'devel-su mv sensors.qcom /system/bin/sensors.qcom
-  devel-su chmod 755 /system/bin/sensors.qcom'
+`devel-su mv sensors.qcom /system/bin/sensors.qcom
+devel-su chmod 755 /system/bin/sensors.qcom`
 and reboot
 
 
