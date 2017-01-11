@@ -1,12 +1,20 @@
 ##Welcome to the sailfish-bacon-images wiki
 
+### Installation
 Latest version see https://github.com/wdehoog/sailfish-bacon-images/releases
 
 The sailfish-bacon image needs to be installed together with a Cyanogenmod image. This needs to be cm-12.1-20151117-SNAPSHOT-YOG7DAO1K6-bacon. 
 
 A great place for finding tips and howtos oncluding installation: https://sailfish-for-opo.tchncs.de/. 
 
-Also check this Sailfish thread: https://forums.oneplus.net/threads/sailfish-os-for-oneplus-one.279537/ for what and how. 
+### Sensors
+For sensors (GPS, Rotation, etc.) to work you will need to replace the file sensors.qcom in 
+see the post from yacuken https://forums.oneplus.net/threads/sailfish-os-for-oneplus-one.279537/page-111#post-15246653 where he offers a download for a fixed sensors_fw. 
+Since flashing the zip might not work with MultiROM you can:
+  'devel-su mv sensors.qcom /system/bin/sensors.qcom
+  devel-su chmod 755 /system/bin/sensors.qcom'
+and reboot
+
 
 ### Gestures
 The following gestures should work:
