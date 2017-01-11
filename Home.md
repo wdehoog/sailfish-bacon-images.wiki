@@ -23,5 +23,5 @@ The following gestures should work:
 * V to toggle the flashlight
 * <,> and || for Previous, Next and Pause (not tested yet)
 
-To enable or disable them write a value to the corresponding file in /proc. For example:
-`echo 1 > /proc/touchpanel/double_tap_enable`
+To enable or disable them write a value to the corresponding file in /proc. 
+For example: `echo 1 > /proc/touchpanel/double_tap_enable`
