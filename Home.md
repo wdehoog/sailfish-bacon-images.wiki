@@ -24,4 +24,5 @@ The following gestures should work:
 * <,> and || for Previous, Next and Pause (not tested yet)
 
 To enable or disable them write a value to the corresponding file in /proc.  
-For example: `echo 1 > /proc/touchpanel/double_tap_enable`
+For example to disable: `echo 0 > /proc/touchpanel/double_tap_enable`  
+Enable by sending: 1.
