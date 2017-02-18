@@ -1,1 +1,6 @@
-Video playing has been a problem for a long time. It was caused by a lowlevel library (omx_vdec) expecting a larger buffer then libstagefright created. There are several ways to fix it but they all need building a custom new CM-12.1 image. Doing that made video recording with the camer stop working.
+Video playing has been a problem for a long time. It was caused by a lowlevel library (omx_vdec) expecting a larger buffer then libstagefright created. There are several ways to fix it but they all need building a custom new CM-12.1 image. Doing that made video recording with the camer stop working. It appeared some commit involving storing meta-data in the buffers needed to be reverted.
+
+So now there is a custom CM-12.1-YOG7D image that has this commit reverted and has enabled most of the code paths normally hidden by QCOM_BSP_LEGACY which will notify the size of the requested buffer.
+
+On the Sailfish side DroidMedia needed some modifications to enable using this notified size. Now video decoding can work. The problem is that the camera which uses the same DroidMediaAllocator does not notify the buffer size it needs. For the camera the default size is the correct one so it should not be altered. So DroidMediaAllocator::createGraphicBuffer must create the correct sized GraphicBuffer in two different ways.
+
