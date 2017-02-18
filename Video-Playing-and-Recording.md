@@ -11,3 +11,4 @@ If something is not correct you might create a debug log. Interesting logs are
 * journalctl: `devel-su journalctl --no-pager > journal.log`
 * dmesg: `dmesg > dmesg.log`
 
+To add a lot of omx debug information to logcat add `vidc.debug.level=7` to `/default.prop` and reboot.
