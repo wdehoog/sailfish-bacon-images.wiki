@@ -6,3 +6,8 @@ On the Sailfish side DroidMedia needed some modifications to enable using this n
 
 The current solution is clearly a hack. If you know of a better way please do tell me.
 
+If something is not correct you might create a debug log. Interesting logs are
+* logcat: `/usr/libexec/droid-hybris/system/bin/logcat > lc.log 2>&1`
+* journalctl: `devel-su journalctl --no-pager > journal.log`
+* dmesg: `dmesg > dmesg.log`
+
