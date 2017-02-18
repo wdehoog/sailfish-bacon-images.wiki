@@ -1,0 +1,1 @@
+Video playing has been a problem for a long time. It was caused by a lowlevel library (omx_vdec) expecting a larger buffer then libstagefright created. There are several ways to fix it but they all need building a custom new CM-12.1 image. Doing that made video recording with the camer stop working.
