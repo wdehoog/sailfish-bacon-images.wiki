@@ -3,7 +3,7 @@ Over-the-Air updates (OTA) seems to work. User 'it-was-me' describes his experie
 Based on [his post](https://forums.oneplus.net/threads/sailfish-os-for-oneplus-one.279537/page-129#post-15899975) and the [Fairphone wiki page](https://wiki.merproject.org/wiki/Adaptations/libhybris/Install_SailfishOS_for_fp2) the following procedure will probably work:
 
 NOTES: 
-* For the current state of Sailfish for OPO you really need to have installed the CM base called cm-12.1-YOG7D-sf-20170218-bacon.zip and this is not part of the OTA process. Updating from other CM bases might work but video decoding and the camera won't work after that.
+* For the current state of Sailfish for OPO you really need to have installed the CM base called cm-12.1-YOG7D-sf-20170218-bacon.zip and this is not part of the OTA process. (Updating from other CM bases will not fail but video decoding and the camera won't work after that.)
 * 'it-was-me' used this procedure with multirom. 
 * I did not test any OTA thing at all.
 
