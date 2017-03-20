@@ -25,3 +25,13 @@ version --dup
 sync
 reboot
 ```
+
+Afterwards listing the repos with `ssu lr` should look like:
+```
+Enabled repositories (global):
+- adaptation-community        ... http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfishos_2.1.0.9/
+- adaptation-community-common ... http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfishos_2.1.0.9/
+- apps                        ... https://releases.jolla.com/jolla-apps/2.1.0.9/armv7hl/
+- hotfixes                    ... https://releases.jolla.com/releases/2.1.0.9/hotfixes/armv7hl/
+- jolla                       ... https://releases.jolla.com/releases/2.1.0.9/jolla/armv7hl/
+```
