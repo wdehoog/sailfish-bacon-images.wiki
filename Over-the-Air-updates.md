@@ -10,10 +10,12 @@ Based on his post and the [Fairphone wiki page](https://wiki.merproject.org/wiki
   * edit /usr/share/ssu/features.d/adaptation-community-common.ini and update the address
     `http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfishos_2.1.0.9`
 Perform the update:
-`devel-su
+```
+devel-su
 ssu release 2.1.0.9
 zypper ref
 zypper up
 version --dup
 sync
-reboot`
+reboot
+```
