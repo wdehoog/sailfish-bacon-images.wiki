@@ -9,7 +9,7 @@ NOTES:
 
 OTA:
 * Backup your Sailfish OS user files. 
-* Open shell with normal nemo user preferrably via ssh
+* Open a shell as user `nemo` preferrably via ssh
 * Change the repositories for example for version 2.1.0.9:
   * edit /usr/share/ssu/features.d/adaptation-community.ini and update the address
     `http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfishos_2.1.0.9/`
