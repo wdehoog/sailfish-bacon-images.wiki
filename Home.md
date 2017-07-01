@@ -3,7 +3,7 @@
 ### Installation
 Latest version see https://github.com/wdehoog/sailfish-bacon-images/releases
 
-The sailfish-bacon image needs to be installed together with a Cyanogenmod image. This needs to be cm-12.1-20151117-SNAPSHOT-YOG7DAO1K6-bacon. 
+The sailfish-bacon image needs to be installed together with a Cyanogenmod image. To fully support camera and video this needs to be cm-12.1-YOG7D-sf-20170218-bacon.zip. 
 
 A great place for finding tips and howtos oncluding installation: https://sailfish-for-opo.tchncs.de/. 
 
