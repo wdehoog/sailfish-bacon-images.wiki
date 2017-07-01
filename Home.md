@@ -5,7 +5,7 @@ Latest version see https://github.com/wdehoog/sailfish-bacon-images/releases
 
 The sailfish-bacon image needs to be installed together with a Cyanogenmod image. To fully support camera and video this needs to be cm-12.1-YOG7D-sf-20170218-bacon.zip. See wiki page [Custom CM12.1 image](https://github.com/wdehoog/sailfish-bacon-images/wiki/Custom-CM-12.1-image).
 
-A great place for finding tips and howtos oncluding installation: https://sailfish-for-opo.tchncs.de/. 
+A great place for finding tips and howtos including installation: https://sailfish-for-opo.tchncs.de/. 
 
 ### Sensors
 For sensors (GPS, Rotation, etc.) to work you will need to replace the file sensors.qcom on your phone.
