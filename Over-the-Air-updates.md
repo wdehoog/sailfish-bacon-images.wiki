@@ -10,15 +10,15 @@ NOTES:
 OTA:
 * Backup your Sailfish OS user files. 
 * Open a shell as user `nemo` preferrably via ssh
-* Change the repositories for example for version 2.1.0.11:
+* Change the repositories for example for version 2.1.2.3:
   * edit /usr/share/ssu/features.d/adaptation-community.ini and update the address
-    `http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfishos_2.1.0.11/`
+    `http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfishos_2.1.2.3/`
   * edit /usr/share/ssu/features.d/adaptation-community-common.ini and update the address
-    `http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfishos_2.1.0.11`
+    `http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfishos_2.1.2.3`
 * Perform the update:
 ```
 devel-su
-ssu release 2.1.0.11
+ssu release 2.1.2.3
 zypper ref
 zypper up
 version --dup
