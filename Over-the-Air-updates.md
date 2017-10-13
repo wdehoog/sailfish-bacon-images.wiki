@@ -31,16 +31,17 @@ Afterwards listing the repos with `ssu lr` should look like:
 Enabled repositories (global):
 - adaptation-community        ... http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfish_latest_armv7hl/
 - adaptation-community-common ... http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfish_latest_armv7hl/
-- apps                        ... https://releases.jolla.com/jolla-apps/2.1.0.11/armv7hl/
-- hotfixes                    ... https://releases.jolla.com/releases/2.1.0.11/hotfixes/armv7hl/
-- jolla                       ... https://releases.jolla.com/releases/2.1.0.11/jolla/armv7hl/
+- apps                        ... https://releases.jolla.com/jolla-apps/2.1.2.3/armv7hl/
+- hotfixes                    ... https://releases.jolla.com/releases/2.1.2.3/hotfixes/armv7hl/
+- jolla                       ... https://releases.jolla.com/releases/2.1.2.3/jolla/armv7hl/
 ```
-or
+or when sailfish_latest_armv7hl is no yet pointing to the latest available one
 ```
 Enabled repositories (global):
-- adaptation-community        ... http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfishos_2.1.0.11/
-- adaptation-community-common ... http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfishos_2.1.0.11/
-- apps                        ... https://releases.jolla.com/jolla-apps/2.1.0.11/armv7hl/
-- hotfixes                    ... https://releases.jolla.com/releases/2.1.0.11/hotfixes/armv7hl/
-- jolla                       ... https://releases.jolla.com/releases/2.1.0.11/jolla/armv7hl/
+- adaptation-community        ... http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfishos_2.1.2.3/
+- adaptation-community-common ... http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfishos_2.1.2.3/
+- apps                        ... https://releases.jolla.com/jolla-apps/2.1.2.3/armv7hl/
+- hotfixes                    ... https://releases.jolla.com/releases/2.1.2.3/hotfixes/armv7hl/
+- jolla                       ... https://releases.jolla.com/releases/2.1.2.3/jolla/armv7hl/
 ```
+Note: make sure the release number matches an actual one.
