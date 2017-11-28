@@ -7,18 +7,20 @@ NOTES:
 * 'it-was-me' used this procedure successfully with and without multirom. 
 * I did not test any OTA thing at all.
 
+**Note: make sure the release number matches an actual one.**
+
 OTA:
 * Backup your Sailfish OS user files. 
 * Open a shell as user `nemo` preferrably via ssh
-* Change the repositories for example for version 2.1.2.3:
+* Change the repositories for example for version 2.1.3.7:
   * edit /usr/share/ssu/features.d/adaptation-community.ini and update the address
-    `http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfishos_2.1.2.3/`
+    `http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfishos_2.1.3.7/`
   * edit /usr/share/ssu/features.d/adaptation-community-common.ini and update the address
-    `http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfishos_2.1.2.3`
+    `http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfishos_2.1.3.7`
 * Perform the update:
 ```
 devel-su
-ssu release 2.1.2.3
+ssu release 2.1.3.7
 zypper ref
 zypper up
 version --dup
@@ -31,17 +33,17 @@ Afterwards listing the repos with `ssu lr` should look like:
 Enabled repositories (global):
 - adaptation-community        ... http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfish_latest_armv7hl/
 - adaptation-community-common ... http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfish_latest_armv7hl/
-- apps                        ... https://releases.jolla.com/jolla-apps/2.1.2.3/armv7hl/
-- hotfixes                    ... https://releases.jolla.com/releases/2.1.2.3/hotfixes/armv7hl/
-- jolla                       ... https://releases.jolla.com/releases/2.1.2.3/jolla/armv7hl/
+- apps                        ... https://releases.jolla.com/jolla-apps/2.1.3.7/armv7hl/
+- hotfixes                    ... https://releases.jolla.com/releases/2.1.3.7/hotfixes/armv7hl/
+- jolla                       ... https://releases.jolla.com/releases/2.1.3.7/jolla/armv7hl/
 ```
 or when sailfish_latest_armv7hl is no yet pointing to the latest available one
 ```
 Enabled repositories (global):
-- adaptation-community        ... http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfishos_2.1.2.3/
-- adaptation-community-common ... http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfishos_2.1.2.3/
-- apps                        ... https://releases.jolla.com/jolla-apps/2.1.2.3/armv7hl/
-- hotfixes                    ... https://releases.jolla.com/releases/2.1.2.3/hotfixes/armv7hl/
-- jolla                       ... https://releases.jolla.com/releases/2.1.2.3/jolla/armv7hl/
+- adaptation-community        ... http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfishos_2.1.3.7/
+- adaptation-community-common ... http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfishos_2.1.3.7/
+- apps                        ... https://releases.jolla.com/jolla-apps/2.1.3.7/armv7hl/
+- hotfixes                    ... https://releases.jolla.com/releases/2.1.3.7/hotfixes/armv7hl/
+- jolla                       ... https://releases.jolla.com/releases/2.1.3.7/jolla/armv7hl/
 ```
 Note: make sure the release number matches an actual one.
