@@ -5,6 +5,7 @@ Based on [his post](https://forums.oneplus.net/threads/sailfish-os-for-oneplus-o
 NOTES: 
 * For the current state of Sailfish for OPO you really need to have installed the CM base called cm-12.1-YOG7D-sf-20170218-bacon.zip and this is not part of the OTA process. (Updating from other CM bases will not fail but video decoding and the camera won't work after that.)
 * 'it-was-me' used this procedure successfully with and without multirom. 
+* As of 2.1.4.14 the image is released from 'testing' repositories instead of 'devel'. so `obs/nemo:/devel:/hw:/oneplus:/bacon` beecame `obs/nemo:/testing:/hw:/oneplus:/bacon`. Both repositories exist so use the one that suits you best.
 * I did not test any OTA thing at all.
 
 **Note: make sure the release number matches an actual one.**
