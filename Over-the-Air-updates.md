@@ -47,4 +47,13 @@ Enabled repositories (global):
 - hotfixes                    ... https://releases.jolla.com/releases/2.1.3.7/hotfixes/armv7hl/
 - jolla                       ... https://releases.jolla.com/releases/2.1.3.7/jolla/armv7hl/
 ```
-Note: make sure the release number matches an actual one.
+or as from release 2.1.4.14 on it has been released from 'testing'
+```
+Enabled repositories (global):
+- adaptation-community        ... http://repo.merproject.org/obs/nemo:/testing:/hw:/oneplus:/bacon/sailfishos_2.1.4.14/
+- adaptation-community-common ... http://repo.merproject.org/obs/nemo:/testing:/hw:/common/sailfishos_2.1.4.14/
+- apps                        ... https://releases.jolla.com/jolla-apps/2.1.4.14/armv7hl/
+- hotfixes                    ... https://releases.jolla.com/releases/2.1.4.14/hotfixes/armv7hl/
+- jolla                       ... https://releases.jolla.com/releases/2.1.4.14/jolla/armv7hl/
+```
+** Note: make sure the release number matches an actual one. **
