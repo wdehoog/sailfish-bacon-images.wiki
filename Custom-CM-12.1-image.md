@@ -1,3 +1,5 @@
+**These SailfishOS builds need to be flashed on top of a specific CM12.1 zip. This CM12.1 zip can be found [here](https://github.com/wdehoog/sailfish-bacon-images/releases/download/2.0.5.6-b6/cm-12.1-YOG7D-sf-20170218-bacon.zip)**
+
 The custom CyanogenMod image is build using branch `stable/cm-12.1-YOG7D`. To keep camera video recording working [this commit](https://github.com/CyanogenMod/android_frameworks_av/commit/b55e3c85b7f4bee99814daad6bc8867cc95b523c) needed to be reverted. This because the current droidmedia and gst-droid libs need to be able to store meta-data in the buffers.
 The blobs are fetched from TheMuppets github. 
 
