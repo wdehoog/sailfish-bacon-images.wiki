@@ -15,9 +15,9 @@ OTA:
 * Open a shell as user `nemo` preferrably via ssh
 * Change the repositories for example for version 3.0.3.9:
   * edit /usr/share/ssu/features.d/adaptation-community.ini and update the address
-    `http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfishos_3.0.3.9/`
+    `http://repo.merproject.org/obs/nemo:/testing:/hw:/oneplus:/bacon/sailfishos_3.0.3.9/`
   * edit /usr/share/ssu/features.d/adaptation-community-common.ini and update the address
-    `http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfishos_3.0.3.9`
+    `http://repo.merproject.org/obs/nemo:/testing:/hw:/common/sailfishos_3.0.3.9`
 * Perform the update:
 ```
 devel-su
@@ -30,24 +30,7 @@ reboot
 ```
 
 Afterwards listing the repos with `ssu lr` should look like:
-```
-Enabled repositories (global):
-- adaptation-community        ... http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfish_latest_armv7hl/
-- adaptation-community-common ... http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfish_latest_armv7hl/
-- apps                        ... https://releases.jolla.com/jolla-apps/3.0.3.9/armv7hl/
-- hotfixes                    ... https://releases.jolla.com/releases/3.0.3.9/hotfixes/armv7hl/
-- jolla                       ... https://releases.jolla.com/releases/3.0.3.9/jolla/armv7hl/
-```
-or when sailfish_latest_armv7hl is no yet pointing to the latest available one
-```
-Enabled repositories (global):
-- adaptation-community        ... http://repo.merproject.org/obs/nemo:/devel:/hw:/oneplus:/bacon/sailfishos_3.0.3.9/
-- adaptation-community-common ... http://repo.merproject.org/obs/nemo:/devel:/hw:/common/sailfishos_3.0.3.9/
-- apps                        ... https://releases.jolla.com/jolla-apps/3.0.3.9/armv7hl/
-- hotfixes                    ... https://releases.jolla.com/releases/3.0.3.9/hotfixes/armv7hl/
-- jolla                       ... https://releases.jolla.com/releases/3.0.3.9/jolla/armv7hl/
-```
-or as from release 2.1.4.14 on it has been released from 'testing'
+
 ```
 Enabled repositories (global):
 - adaptation-community        ... http://repo.merproject.org/obs/nemo:/testing:/hw:/oneplus:/bacon/sailfishos_3.0.3.9/
@@ -56,4 +39,5 @@ Enabled repositories (global):
 - hotfixes                    ... https://releases.jolla.com/releases/3.0.3.9/hotfixes/armv7hl/
 - jolla                       ... https://releases.jolla.com/releases/3.0.3.9/jolla/armv7hl/
 ```
-** Note: make sure the release number matches an actual one. **
+
+**Note: make sure the release number matches an actual one.**
