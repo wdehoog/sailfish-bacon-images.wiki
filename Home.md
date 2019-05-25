@@ -7,6 +7,8 @@ The sailfish-bacon image needs to be installed together with a Cyanogenmod image
 
 A great place for finding tips and howtos including installation: https://sailfish-for-opo.tchncs.de/. 
 
+If you want see [boot-logo](https://github.com/wdehoog/sailfish-bacon-images/tree/master/boot-logo) for how to replace your boot logo.
+
 ### Gestures
 The following gestures should work:
 * Circle to open the camera
