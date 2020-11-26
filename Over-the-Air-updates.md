@@ -13,15 +13,15 @@ NOTES:
 OTA:
 * Backup your Sailfish OS user files. 
 * Open a shell as user `nemo` preferrably via ssh
-* Change the repositories for example for version 3.0.3.9:
+* Change the repositories for example for version 3.4.0.24:
   * edit /usr/share/ssu/features.d/adaptation-community.ini and update the address
-    `http://repo.merproject.org/obs/nemo:/testing:/hw:/oneplus:/bacon/sailfishos_3.0.3.9/`
+    `http://repo.merproject.org/obs/nemo:/testing:/hw:/oneplus:/bacon/sailfishos_3.4.0.24/`
   * edit /usr/share/ssu/features.d/adaptation-community-common.ini and update the address
-    `http://repo.merproject.org/obs/nemo:/testing:/hw:/common/sailfishos_3.0.3.9`
+    `http://repo.merproject.org/obs/nemo:/testing:/hw:/common/sailfishos_3.4.0.24`
 * Perform the update:
 ```
 devel-su
-ssu release 3.0.3.9
+ssu release 3.4.0.24
 zypper ref
 zypper up
 version --dup
@@ -33,11 +33,11 @@ Afterwards listing the repos with `ssu lr` should look like:
 
 ```
 Enabled repositories (global):
-- adaptation-community        ... http://repo.merproject.org/obs/nemo:/testing:/hw:/oneplus:/bacon/sailfishos_3.0.3.9/
-- adaptation-community-common ... http://repo.merproject.org/obs/nemo:/testing:/hw:/common/sailfishos_3.0.3.9/
-- apps                        ... https://releases.jolla.com/jolla-apps/3.0.3.9/armv7hl/
-- hotfixes                    ... https://releases.jolla.com/releases/3.0.3.9/hotfixes/armv7hl/
-- jolla                       ... https://releases.jolla.com/releases/3.0.3.9/jolla/armv7hl/
+- adaptation-community        ... http://repo.merproject.org/obs/nemo:/testing:/hw:/oneplus:/bacon/sailfishos_3.4.0.24/
+- adaptation-community-common ... http://repo.merproject.org/obs/nemo:/testing:/hw:/common/sailfishos_3.4.0.24/
+- apps                        ... https://releases.jolla.com/jolla-apps/3.4.0.24/armv7hl/
+- hotfixes                    ... https://releases.jolla.com/releases/3.4.0.24/hotfixes/armv7hl/
+- jolla                       ... https://releases.jolla.com/releases/3.4.0.24/jolla/armv7hl/
 ```
 
 **Note: make sure the release number matches an actual one.**
