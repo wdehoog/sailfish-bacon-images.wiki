@@ -25,5 +25,5 @@ For example:
 ```
 cat journal.log | curl -F 'f:1=<-' ix.io
 ```
-
+on success it will print the resulting url.
 
