@@ -19,7 +19,7 @@ If something is not working you might get some information from the logs. Intere
  * logcat: /usr/libexec/droid-hybris/system/bin/logcat > lc.log 2>&1
  * kernel: dmesg > dmesg.log
 
-To share the logs use some online paste service. For example [https://ix.io](https://ix.io).
+To share the logs use some online paste service. For example [http://ix.io](http://ix.io).
 
 For example:
 ```
